@@ -1,15 +1,16 @@
 # Header
 menu:
   Home: /
-  Archives: /archives
-  Tags: /tags
-  Categories: /categories
+  About: /about
+  # Archives: /archives
+  # Tags: /tags
+  # Categories: /categories
   Github:
-    url: https://github.com/klugjo/hexo-theme-clean-blog
+    url: https://github.com/ernest-phillips
     icon: github
 
 # Title on top left of menu. Leave empty to use main blog title
-menu_title: Configurable Title
+menu_title: 
 
 # URL of the Home page image
 index_cover: img/home-bg.jpg
@@ -37,10 +38,10 @@ addthis:
 favicon:
 
 # Social Accounts
-twitter_url:
+twitter_url: https://twitter.com/ErnGetsGood
 twitter_handle:
 facebook_url:
-github_url: https://github.com/klugjo/hexo-theme-clean-blog
+github_url: https://github.com/ernest-phillips
 gitlab_url:
 linkedin_url:
 mailto:
