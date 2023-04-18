@@ -108,11 +108,13 @@ hr.small
 
 .intro-header
   background-color gray
+  filter saturate(50%)
   background-position center center
   background-attachment scroll
   @extend .background-cover
   margin-bottom 50px
   .site-heading, .post-heading, .page-heading
+    filter drop-shadow(0 0 0.75rem black)
     padding 100px 0 50px
     color white
     @media only screen and (min-width: 768px)
