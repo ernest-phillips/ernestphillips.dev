@@ -7,7 +7,7 @@ layout: page
 ---
 # Ernest Phillips
 
-Sacramento, CA • ernestlphillips@gmail.com
+Sacramento, CA • thehighlysensitiveprogrammer@gmail.com
 [github.com/ernest-phillips](http://github.com/ernest-phillips) • [linkedin.com/in/ernestlphillips](http://linkedin.com/in/ernestlphillips)
 
 ## Summary
