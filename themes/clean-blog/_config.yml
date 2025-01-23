@@ -2,6 +2,7 @@
 menu:
   Home: /
   About: /about
+  Resume: /resume
   # Archives: /archives
   # Tags: /tags
   # Categories: /categories
@@ -10,7 +11,7 @@ menu:
     icon: github
 
 # Title on top left of menu. Leave empty to use main blog title
-menu_title: 
+menu_title:
 
 # URL of the Home page image
 index_cover: img/william-daigneault.jpg
