@@ -1,8 +1,9 @@
 ---
 title:
-  '[object Object]': null
+  Resume
 date:
-  '[object Object]': null
+  2025-01-23
+layout: page
 ---
 # Ernest Phillips
 
